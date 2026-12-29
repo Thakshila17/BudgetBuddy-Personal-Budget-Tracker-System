@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.12.35527.113
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Budget_Tracker", "Budget_Tracker\Budget_Tracker.csproj", "{1A6D862C-8AEA-4E67-A759-2D8421BEDDE6}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Budget_Tracker", "BudgetBuddy\Budget_Tracker.csproj", "{1A6D862C-8AEA-4E67-A759-2D8421BEDDE6}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
